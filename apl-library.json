@@ -1,0 +1,20 @@
+{
+  "name": "motionmount",
+  "package": "python-motionmount",
+  "version": "1.0.0",
+  "title": "مكتبة motionmount للغة APL",
+  "description": "مكتبة motionmount للغة APL. كلمات عربية للغة APL تلف حزمة motionmount.",
+  "entry": "motionmount_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-motionmount"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "motionmount"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-motionmount"
+}
